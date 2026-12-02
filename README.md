@@ -6,7 +6,8 @@ usage: harvester.py [-h] [--dest DEST | --verify ARCHIVE_DIR | --restore ARCHIVE
 
 Harvest, SHA-256 verify, and restore Windows game saves, keybinds, OBS, NVIDIA/3DMark, screenshots, and IDE configs.
 
-> options:
+```
+options:
   -h, --help            show this help message and exit
   --dest DEST           HARVEST mode: destination folder on backup drive (e.g. E:\Staged).
   --verify ARCHIVE_DIR  VERIFY mode: read-only SHA-256 audit of a Profile_Harvest_<timestamp> folder.
